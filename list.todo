@@ -1,0 +1,72 @@
+SECURE NOTES - 4 HOUR MVP TODO
+
+GOAL
+Build a working Secure Notes app that can create, edit, delete, and persist notes locally, with biometric access and basic localization.
+
+1. SETUP AND DEPENDENCIES  (20-30 min)
+  Add these packages:
+  sqflite
+  path_provider
+  local_auth
+  flutter_localizations
+  Keep the existing Flutter project structure.
+  Update README.md with the project goal and run instructions.
+
+2. LOCAL DATABASE  (45-60 min)
+  Create a simple note model with:
+  id
+  title
+  description
+  position for ordering
+  Create a database helper/service.
+  Store the database in the app documents directory.
+  Implement these methods:
+  getAllNotes
+  addNote
+  updateNote
+  deleteNote
+  deleteAllNotes
+  Make sure notes persist after app restart.
+
+3. BIOMETRIC UNLOCK  (30-40 min)
+  Add an unlock gate before the notes screen.
+  Use local_auth for fingerprint or face recognition.
+  Show a fallback message if biometrics are unavailable or fail.
+  Allow entry to the app only after successful authentication.
+
+4. NOTES SCREENS  (60-75 min)
+  Build the main notes list screen.
+  Show each note title and description.
+  Add create, edit, and delete actions.
+  Add swipe-to-delete for one note.
+  Add a delete-all action.
+  Add a note creation screen with validation.
+  Add an edit screen with prefilled fields and validation.
+  Keep the UI simple and usable.
+
+5. BASIC ORDERING AND LOCALIZATION  (30-40 min)
+  Add drag-and-drop reordering if time allows.
+  Save the order in the database using the position field.
+  Localize the main visible text in English and one extra language.
+  Translate only the core UI strings needed for the MVP.
+
+6. FINAL CHECKS  (20-30 min)
+  Test add, edit, delete, and persistence.
+  Test biometric unlock on a device or supported emulator.
+  Verify the app builds and runs.
+  Fix only blocking issues.
+
+NON-GOALS
+  No rich text editor.
+  No backup and restore.
+  No note sharing.
+  No encryption layer beyond biometric access.
+  No advanced search or tags.
+  No dark mode customization.
+
+IF TIME REMAINS
+  Improve styling.
+  Add search.
+  Add categories or tags.
+  Improve localization coverage.
+  Add note timestamps.
